@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1 class="app__title">Snake Game</h1>
+      <div class="app__controls">
+        <button id="startBtn" type="button">Start</button>
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="restartBtn" type="button">Restart</button>
+      </div>
+    </header>
+
+    <section class="app__body">
+      <div class="hud">
+        <div class="hud__item">Score: <span id="score">0</span></div>
+        <div class="hud__item">High Score: <span id="highScore">0</span></div>
+        <div class="hud__item">Speed: <span id="speed">1x</span></div>
+      </div>
+      <div class="canvas__wrapper">
+        <canvas id="gameCanvas" width="400" height="400" aria-label="Snake game board"></canvas>
+        <div id="status" class="status"></div>
+      </div>
+    </section>
+
+    <section class="app__instructions">
+      <h2>How to Play</h2>
+      <ul>
+        <li>Use arrow keys or WASD to move the snake.</li>
+        <li>Press <strong>Start</strong> to begin and <strong>Pause</strong> to pause/resume.</li>
+        <li>Press <strong>Restart</strong> to reset the game at any time.</li>
+        <li>Eat apples to grow and increase your score. The snake speeds up as you grow.</li>
+        <li>Avoid running into walls or your own tail.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
